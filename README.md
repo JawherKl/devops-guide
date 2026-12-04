@@ -67,6 +67,14 @@ devops-guide/
 │   ├── server-management/  # Configuration, services, SSH, user management
 │   ├── tools/              # Productivity tools: make, jq, curl, yq, etc.
 │   └── version-control/    # Git workflows, branching strategies, hooks
+├── devops-engineer/
+│   ├── 01-junior-devops/
+│   ├── 02-devops-engineer/
+│   ├── 03-senior-devops/
+│   ├── 04-platform-ai-infra-engineer/
+│   ├── 05-principal/
+│   ├── 06-cto-architect/
+│   └── README.md  (Main overview)
 ├── .gitignore
 ├── LICENSE
 └── README.md
