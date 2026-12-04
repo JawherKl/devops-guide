@@ -1,7 +1,7 @@
 # 🤖 Explores AI/ML Workloads
 
 ## 📖 Overview
-AI and Machine Learning are no longer just for data scientists; they are becoming a core part of infrastructure. As a Junior DevOps Engineer, you don't need to know how to train a neural network from scratch, but you *do* need to understand how AI workloads differ from traditional web applications. They are resource-heavy and require specific environments.
+AI and Machine Learning are no longer just for data scientists, they are becoming a core part of infrastructure. As a Junior DevOps Engineer, you don't need to know how to train a neural network from scratch, but you *do* need to understand how AI workloads differ from traditional web applications. They are resource-heavy and require specific environments.
 
 ## 🧠 Key Concepts to Master
 
