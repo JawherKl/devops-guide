@@ -30,5 +30,7 @@ Based on the DevOps Career Roadmap, your responsibilities will revolve around th
 *   **Cloud Financial Management (FinOps):** CloudHealth, Apptio.
 
 ---
+
 *Previous Stage: [Platform / AI Infra Engineer (6-8 years)](../04-platform-ai-infra-engineer/README.md)*
+
 *Next Stage: [CTO / Architect (10+ years)](../06-cto-architect/README.md)*
