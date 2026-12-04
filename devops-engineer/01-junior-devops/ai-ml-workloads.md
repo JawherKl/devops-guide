@@ -1,16 +1,24 @@
-# 🤖 Explore AI/ML Workloads
+# 🤖 Explores AI/ML Workloads
 
-## Overview
-Even as a junior, it's crucial to understand how AI/ML workloads differ from traditional web applications. They are more resource-intensive and require specialized hardware.
+## 📖 Overview
+AI and Machine Learning are no longer just for data scientists; they are becoming a core part of infrastructure. As a Junior DevOps Engineer, you don't need to know how to train a neural network from scratch, but you *do* need to understand how AI workloads differ from traditional web applications. They are resource-heavy and require specific environments.
 
-## Key Concepts to Master
-*   **Compute Requirements:** CPUs vs. GPUs vs. TPUs.
-*   **Data Handling:** Handling large datasets, object storage for models.
-*   **The ML Lifecycle:** Data gathering -> Training -> Inference.
+## 🧠 Key Concepts to Master
+
+*   **Compute Requirements:** Understanding why ML often requires GPUs (Graphics Processing Units) or specialized hardware (like TPUs) instead of standard CPUs.
+*   **The ML Lifecycle:**
+    *   *Training:* The resource-intensive phase where the model learns from data.
+    *   *Inference:* The phase where the trained model makes predictions (requires less compute, but needs to be fast).
+*   **Data Handling:** ML models need massive amounts of data. Understanding how to mount large storage volumes or use object storage (like S3) for datasets.
+*   **Containerization for ML:** Why Docker is crucial for packaging ML models and their dependencies (Python, PyTorch, TensorFlow) so they run consistently.
 
 ## 🛠️ Tools to Explore
-*   **Platforms:** Hugging Face, AWS SageMaker (basic overview).
-*   **Containers:** Docker (learning to containerize a simple Python ML script).
+*   **Environment:** Jupyter Notebooks (just to see how data scientists work).
+*   **Containerization:** Docker.
+*   **Hardware Monitoring:** `nvidia-smi` (if you have access to a GPU machine, or read about it).
 
-## 💡 Actionable Goal
-Run a simple pre-trained machine learning model (like a basic image classifier) inside a Docker container on your local machine.
+## 🎯 Actionable Goals (How to Practice)
+
+1.  **Containerize an ML App:** Find a simple "Hello World" machine learning script on GitHub (e.g., a Python script that predicts housing prices). Write a `Dockerfile` to containerize it. Run the container locally.
+2.  **Resource Monitoring:** Run a heavy script inside a Docker container and use the `docker stats` command to observe the CPU and RAM usage. Notice how much more memory it uses compared to a simple web server.
+3.  **Explore Model Registries:** Read up on what a "Model Registry" is (like MLflow) and why infrastructure engineers need to support them for versioning AI models.
