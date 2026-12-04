@@ -30,5 +30,7 @@ Based on the DevOps Career Roadmap, your responsibilities will revolve around th
 *   **Incident Management:** PagerDuty, Opsgenie, Incident.io
 
 ---
+
 *Previous Stage: [DevOps Engineer (2-4 years)](../02-devops-engineer/README.md)*
+
 *Next Stage: [Platform / AI Infra Engineer (6-8 years)](../04-platform-ai-infra-engineer/README.md)*
