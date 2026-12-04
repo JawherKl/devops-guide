@@ -30,5 +30,7 @@ Based on the DevOps Career Roadmap, your responsibilities will revolve around th
 *   **AI/ML Infrastructure:** Kubeflow, MLflow, Ray, KServe, Nvidia GPU Operator
 
 ---
+
 *Previous Stage: [Senior DevOps (4-6 years)](../03-senior-devops/README.md)*
+
 *Next Stage: [Principal (8-10 years)](../05-principal/README.md)*
