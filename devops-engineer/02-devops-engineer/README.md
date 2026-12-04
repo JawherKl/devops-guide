@@ -30,5 +30,7 @@ Based on the DevOps Career Roadmap, your responsibilities will revolve around th
 *   **Scripting:** Advanced Bash, Python
 
 ---
+
 *Previous Stage: [Junior DevOps (0-2 years)](../01-junior-devops/README.md)*
+
 *Next Stage: [Senior DevOps (4-6 years)](../03-senior-devops/README.md)*
