@@ -30,5 +30,7 @@ Based on the DevOps Career Roadmap, your responsibilities will revolve around th
 *   **Governance:** SOC2, ISO 27001, GDPR, HIPAA compliance at an enterprise level.
 
 ---
+
 *Previous Stage: [Principal (8-10 years)](../05-principal/README.md)*
+
 *Return to: [Main Repository Roadmap](../README.md)*
